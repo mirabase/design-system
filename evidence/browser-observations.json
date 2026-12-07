@@ -1,0 +1,188 @@
+[
+  {
+    "route": "/",
+    "title": "Mirabase | Data Layer for Agents",
+    "fonts": [
+      "Poppins",
+      "Poppins",
+      "Geist Pixel",
+      "Geist Mono"
+    ],
+    "headings": [
+      {
+        "text": "Mirabase Data Layer",
+        "font": "\"Geist Mono\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", ui-monospace, SFMono-Regular, Menlo, monospace",
+        "size": "14px",
+        "weight": "500"
+      },
+      {
+        "text": "One API key for context management",
+        "font": "\"Geist Pixel\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Geist Mono\", ui-monospace, monospace",
+        "size": "52px",
+        "weight": "500"
+      },
+      {
+        "text": "Security, reliability, and speed",
+        "font": "\"Geist Pixel\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Geist Mono\", ui-monospace, monospace",
+        "size": "52px",
+        "weight": "500"
+      },
+      {
+        "text": "Mirabase Cloud",
+        "font": "\"Geist Pixel\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Geist Mono\", ui-monospace, monospace",
+        "size": "52px",
+        "weight": "500"
+      },
+      {
+        "text": "Docs",
+        "font": "\"Geist Mono\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", ui-monospace, SFMono-Regular, Menlo, monospace",
+        "size": "13px",
+        "weight": "500"
+      },
+      {
+        "text": "Mirabase",
+        "font": "\"Geist Mono\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", ui-monospace, SFMono-Regular, Menlo, monospace",
+        "size": "13px",
+        "weight": "500"
+      }
+    ],
+    "tabs": 24,
+    "overflow": false
+  },
+  {
+    "route": "/architecture",
+    "title": "Architecture | Mirabase Data Layer",
+    "fonts": [
+      "Poppins",
+      "Poppins",
+      "Geist Pixel",
+      "Geist Mono"
+    ],
+    "headings": [
+      {
+        "text": "Architecture",
+        "font": "\"Geist Pixel\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Geist Mono\", ui-monospace, monospace",
+        "size": "56px",
+        "weight": "500"
+      },
+      {
+        "text": "Architecture",
+        "font": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", monospace",
+        "size": "14px",
+        "weight": "500"
+      },
+      {
+        "text": "Docs",
+        "font": "\"Geist Mono\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", ui-monospace, SFMono-Regular, Menlo, monospace",
+        "size": "13px",
+        "weight": "500"
+      },
+      {
+        "text": "Mirabase",
+        "font": "\"Geist Mono\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", ui-monospace, SFMono-Regular, Menlo, monospace",
+        "size": "13px",
+        "weight": "500"
+      }
+    ],
+    "tabs": 4,
+    "overflow": false
+  },
+  {
+    "route": "/compare",
+    "title": "Comparison | Mirabase Data Layer",
+    "fonts": [
+      "Poppins",
+      "Poppins",
+      "Geist Pixel",
+      "Geist Mono"
+    ],
+    "headings": [
+      {
+        "text": "Comparison",
+        "font": "\"Geist Pixel\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Geist Mono\", ui-monospace, monospace",
+        "size": "56px",
+        "weight": "500"
+      },
+      {
+        "text": "LoCoMo results",
+        "font": "\"Geist Pixel\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", \"Geist Mono\", ui-monospace, monospace",
+        "size": "36px",
+        "weight": "500"
+      },
+      {
+        "text": "Docs",
+        "font": "\"Geist Mono\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", ui-monospace, SFMono-Regular, Menlo, monospace",
+        "size": "13px",
+        "weight": "500"
+      },
+      {
+        "text": "Mirabase",
+        "font": "\"Geist Mono\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", ui-monospace, SFMono-Regular, Menlo, monospace",
+        "size": "13px",
+        "weight": "500"
+      }
+    ],
+    "tabs": 0,
+    "overflow": false
+  },
+  {
+    "route": "/developers",
+    "title": "Developer docs | Mirabase developer docs",
+    "fonts": [],
+    "headings": [
+      {
+        "text": "Developer docs",
+        "font": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", monospace",
+        "size": "34px",
+        "weight": "500"
+      },
+      {
+        "text": "The basics",
+        "font": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", monospace",
+        "size": "22px",
+        "weight": "500"
+      },
+      {
+        "text": "What is available",
+        "font": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", monospace",
+        "size": "22px",
+        "weight": "500"
+      },
+      {
+        "text": "Contents",
+        "font": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", monospace",
+        "size": "22px",
+        "weight": "500"
+      }
+    ],
+    "tabs": 0,
+    "overflow": false
+  },
+  {
+    "route": "/developers/api",
+    "title": "API reference | Mirabase developer docs",
+    "fonts": [],
+    "headings": [
+      {
+        "text": "API reference",
+        "font": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", monospace",
+        "size": "34px",
+        "weight": "500"
+      },
+      {
+        "text": "Common headers",
+        "font": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", monospace",
+        "size": "22px",
+        "weight": "500"
+      },
+      {
+        "text": "Endpoint groups",
+        "font": "ui-monospace, \"SF Mono\", \"JetBrains Mono\", Menlo, Consolas, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", monospace",
+        "size": "22px",
+        "weight": "500"
+      }
+    ],
+    "tabs": 0,
+    "overflow": false
+  }
+]

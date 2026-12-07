@@ -1,0 +1,163 @@
+{
+  "capturedAt": "2026-11-24T03:12:19.013Z",
+  "widths": [
+    {
+      "width": 1440,
+      "status": 200,
+      "page": false,
+      "scroll": 1440
+    },
+    {
+      "width": 1181,
+      "status": 200,
+      "page": false,
+      "scroll": 1181
+    },
+    {
+      "width": 1179,
+      "status": 200,
+      "page": false,
+      "scroll": 1179
+    },
+    {
+      "width": 861,
+      "status": 200,
+      "page": false,
+      "scroll": 861
+    },
+    {
+      "width": 859,
+      "status": 200,
+      "page": false,
+      "scroll": 859
+    },
+    {
+      "width": 721,
+      "status": 200,
+      "page": false,
+      "scroll": 721
+    },
+    {
+      "width": 639,
+      "status": 200,
+      "page": false,
+      "scroll": 639
+    },
+    {
+      "width": 480,
+      "status": 200,
+      "page": false,
+      "scroll": 480
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "page": false,
+      "scroll": 390
+    },
+    {
+      "width": 320,
+      "status": 200,
+      "page": false,
+      "scroll": 320
+    }
+  ],
+  "checks": {
+    "feed": true,
+    "theme": true,
+    "themeSwatches": true,
+    "language": true,
+    "tabsKeyboard": true,
+    "dialogEscape": true,
+    "reducedMotion": true,
+    "artworkDownload": true,
+    "jsonExports": true
+  },
+  "errors": [],
+  "dashboard": {
+    "checkedAt": "2026-12-07",
+    "chapter": "#dashboard (Dashboard / Overview)",
+    "follows": "Console Overview as of 2026-12-07",
+    "method": "A headless Chromium-based browser, scripted. Compared against the console's local sample-data preview at 1440, 1024 and 375. Sample data only; no account was connected.",
+    "widths": [
+      {
+        "width": 1440,
+        "pageScroll": false
+      },
+      {
+        "width": 1024,
+        "pageScroll": false,
+        "note": "In English the page scrolls 14px at 1024px because of a .small-action link outside this chapter that the guide already had; nothing in #dashboard is wider than the viewport"
+      },
+      {
+        "width": 375,
+        "pageScroll": false
+      }
+    ],
+    "checks": {
+      "fileProtocolNoErrors": true,
+      "paletteMonoAndBlue": true,
+      "languageZhAndEn": true,
+      "noOverflowAt375EveryState": true,
+      "compositionStatesDefaultOnboardedLoadingEmptyErrorMemberNoSpace": true,
+      "longContentAndAgentPanelToggles": true,
+      "refreshKeepsContentAndIgnoresRepeat": true,
+      "errorRetry": true,
+      "checklistToggleAdvanceDoneReset": true,
+      "spacePickerArrowsEscapeTypeAheadOutsideClick": true,
+      "graphPinByEnterCardSourceLinkZoomFitLayoutEscape": true,
+      "confirmPairArmEscapeConfirmCancel": true,
+      "sidebarCurrentItemOutlined": true,
+      "busyIgnoresRepeatActivation": true,
+      "pressAnimationRunsFully": true,
+      "skeletonReplayRevealsOnce": true,
+      "reducedFlagPressAndSkeleton": true,
+      "noVendorNamesOnlyMirabaseIoDomain": true
+    },
+    "notReproduced": [
+      "Memory graph is a still SVG: no canvas, drag, wheel zoom, hover lighting or arrow-key traversal",
+      "Record card stays in the page flow instead of the console's fixed card and bottom sheet",
+      "File record card is shortened (no modality icon, parsed summary or file actions)",
+      "Agent connection panel is built from source; the demo preview hides it",
+      "Account e-mail is left out of the sidebar",
+      "The console ships the blue palette only; monochrome is the guide's own rendering"
+    ],
+    "notChecked": [
+      "Screen readers (VoiceOver, NVDA) were not run",
+      "Touch input was not exercised",
+      "Dark modes of the guide were not captured for this chapter",
+      "Safari and Firefox were not opened",
+      "forced-colors and prefers-contrast were not emulated",
+      "The Chinese console interface was checked from its strings, not from a running preview",
+      "The other chapters were not re-verified in this update"
+    ],
+    "errors": []
+  },
+  "package": {
+    "checkedAt": "2026-12-07",
+    "version": "0.3.0",
+    "method": "A headless Chromium-based browser, scripted, opening index.html and both examples from file:// and from a static server at the repository root. node scripts/check.mjs and node scripts/build-dtcg.mjs --check were run as well.",
+    "checks": {
+      "repositoryCheckScriptPasses": true,
+      "dtcgExportIsCurrent": true,
+      "guideFromFileAndHttpNoConsoleErrors": true,
+      "noFailedRequestsOverHttp": true,
+      "everyChapterRendersZhAndEnMonoAndBlue": true,
+      "sidebarLinksResolve": true,
+      "imagesLoad": true,
+      "dashboardInteractionsFromFileAndHttp": true,
+      "examplesUseOnlyTokensFontsBaseComponentsDashboard": true,
+      "exampleFontsLoadOverHttp": true,
+      "examplesNoPageScrollAt375": true,
+      "basicExampleFourPalettesAndFormValidation": true,
+      "computedStylesUnchangedAfterCssSplit": "Every element and its ::before/::after compared with the previous single-bundle guide in four palettes at 1440, 1000, 700, 500, 375 and 340"
+    },
+    "notChecked": [
+      "The published site address was not opened; only a local static server stood in for it",
+      "npm install from the repository was not run",
+      "Safari and Firefox were not opened",
+      "Screen readers and touch input were not exercised",
+      "The examples were not checked in forced-colors or with reduced motion"
+    ]
+  }
+}

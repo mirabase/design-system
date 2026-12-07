@@ -1,0 +1,6 @@
+/* Mirabase design system: everything in one import. Tokens, fonts, element defaults, components.
+   The console overview patterns are separate: add css/dashboard.css when you need them. */
+@import url("../tokens/tokens.css");
+@import url("fonts.css");
+@import url("base.css");
+@import url("components.css");

@@ -1,0 +1,94 @@
+{
+  "scope": [
+    "https://mirabase.io/",
+    "https://mirabase.io/architecture",
+    "https://mirabase.io/compare",
+    "https://mirabase.io/developers",
+    "https://mirabase.io/developers/api",
+    "https://mirabase.io/zh"
+  ],
+  "unvisited": [
+    "/developers/* (除首页及 API 索引外的细分内容)",
+    "console.mirabase.io (认证与跨域)",
+    "个人 App 的网站（另一产品作用域）"
+  ],
+  "matrix": [
+    {
+      "family": "设计原则",
+      "finding": "开发者门户，以大号 Geist、单词像素处理、工程图和索引构成层级",
+      "status": "inferred"
+    },
+    {
+      "family": "色彩",
+      "finding": "作用域变量实测，纸白到淡薰衣草灰；系统深色；蓝色主操作为保留的本地套色",
+      "status": "observed"
+    },
+    {
+      "family": "字体",
+      "finding": "Geist 与 Geist Mono 已加载，Geist Pixel 限 more.；中文系统回落",
+      "status": "observed"
+    },
+    {
+      "family": "空间与布局",
+      "finding": "1600px 内容框，16–24px 响应边距；能力区两列，1180px 合列、640px 图文上下",
+      "status": "observed"
+    },
+    {
+      "family": "形状与表面",
+      "finding": "0 圆角，无阴影；标签下实线、列间点状结构、部分历史虚线仍存在",
+      "status": "observed"
+    },
+    {
+      "family": "图形与资产",
+      "finding": "四个框式线图，SVG 1.75px 圆头圆连接；十字定位标记",
+      "status": "observed"
+    },
+    {
+      "family": "动作与导航",
+      "finding": "方括号快捷键、单字母导航开关、Mono 控件、48px 桌面 CTA",
+      "status": "observed"
+    },
+    {
+      "family": "输入与选择",
+      "finding": "Feed 原生复选筛选，分组可折叠；本地表单与错误状态为补全",
+      "status": "observed"
+    },
+    {
+      "family": "内容与反馈",
+      "finding": "Feed 行、日期、类型 chip、展开详情、API 代码、比较表",
+      "status": "observed"
+    },
+    {
+      "family": "动效",
+      "finding": "颜色 140ms ease-out；指标 ticker 90s linear，悬停/焦点暂停，减少动效静态换行",
+      "status": "observed"
+    },
+    {
+      "family": "组合",
+      "finding": "重构 hero、四能力工程图、可筛选 Feed 和本地接入演示",
+      "status": "proposed"
+    },
+    {
+      "family": "韧性",
+      "finding": "六路由 1440/390px 与源站深色减弱动效采样；本地另行验证",
+      "status": "observed"
+    },
+    {
+      "family": "交付",
+      "finding": "当前 registry、导出、源码证据、11.23 规范差异报告",
+      "status": "proposed"
+    },
+    {
+      "family": "控制台概览",
+      "finding": "登录后 Overview 的侧栏、页头、Space 选择器、索引状态、四层摘要、接入清单、空 Space 预览、记忆图谱（静态图）、Agent 接入面板、活动列表、状态标签、状态块与占位；对照 2026-12-07 的控制台源码和本地示例数据预览，未连接线上账号",
+      "status": "proposed"
+    }
+  ],
+  "additionalInspected": [
+    "https://mirabase.io/developers/quickstart",
+    "https://mirabase.io/developers/api/files"
+  ],
+  "localSources": [
+    "Console → Overview: local sample-data preview of the signed-in page, 2026-12-07"
+  ]
+}

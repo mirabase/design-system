@@ -1,0 +1,53 @@
+{
+  "name": "@mirabase/design-system",
+  "version": "0.3.0",
+  "description": "Mirabase design system: design tokens, fonts, component styles and the console overview patterns, with a guide that documents them.",
+  "license": "Apache-2.0",
+  "homepage": "https://mirabase.github.io/design-system/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mirabase/design-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mirabase/design-system/issues"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "css",
+    "mirabase"
+  ],
+  "style": "css/mirabase.css",
+  "main": "css/mirabase.css",
+  "exports": {
+    ".": "./css/mirabase.css",
+    "./mirabase.css": "./css/mirabase.css",
+    "./tokens.css": "./tokens/tokens.css",
+    "./fonts.css": "./css/fonts.css",
+    "./base.css": "./css/base.css",
+    "./components.css": "./css/components.css",
+    "./dashboard.css": "./css/dashboard.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./tokens.resolved.json": "./tokens/tokens.resolved.json",
+    "./tokens.dtcg.json": "./tokens/tokens.dtcg.json",
+    "./fonts/*": "./fonts/*",
+    "./brand/*": "./brand/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "tokens",
+    "css",
+    "fonts",
+    "brand"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "build:tokens": "node scripts/build-dtcg.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

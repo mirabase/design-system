@@ -1,0 +1,67 @@
+[
+  {
+    "family": "CTA hover",
+    "value": {
+      "color": "rgb(20, 20, 20)",
+      "background": "rgba(20, 20, 20, 0.07)",
+      "transition": "background-color 0.14s ease-out, color 0.14s ease-out"
+    }
+  },
+  {
+    "family": "Show prompt",
+    "visible": 1
+  },
+  {
+    "family": "ticker pause",
+    "value": "paused"
+  },
+  {
+    "family": "Feed filter",
+    "checked": true,
+    "rows": 12
+  },
+  {
+    "family": "Feed expand",
+    "expanded": "true"
+  },
+  {
+    "family": "additional docs",
+    "url": "https://mirabase.io/developers/quickstart",
+    "title": "5-minute quickstart | Mirabase developer docs",
+    "headings": [
+      "5-minute quickstart",
+      "Before you begin",
+      "Step 1: Sign up and create an API key",
+      "Step 2: Write a file by path",
+      "Step 3: Read the file",
+      "Step 4: Edit the file and see its versions",
+      "Step 5: Compare and revert",
+      "Step 6: Let an Agent work on a branch",
+      "Step 7: Ask about the files and get citations",
+      "Step 8: Connect an Agent over MCP",
+      "Troubleshoot",
+      "Next steps"
+    ],
+    "font": "Geist, \"Geist Fallback\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+  },
+  {
+    "family": "additional docs",
+    "url": "https://mirabase.io/developers/api/files",
+    "title": "Files | Mirabase developer docs",
+    "headings": [
+      "Files",
+      "Read a file",
+      "Read a file's headers",
+      "Write a file",
+      "Edit a file's text",
+      "Delete a file",
+      "Write and delete in a batch",
+      "Get a file's download URL",
+      "Diff versions by path",
+      "Read lineage by path",
+      "Revert by path",
+      "List versions by path"
+    ],
+    "font": "Geist, \"Geist Fallback\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+  }
+]

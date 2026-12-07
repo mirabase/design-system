@@ -1,0 +1,20 @@
+/* Mirabase design system: the three Geist faces (SIL Open Font License 1.1, see ../fonts/OFL.txt).
+   tokens.css names them through --mb-type-body, --mb-type-code and --mb-type-pixel. */
+@font-face {
+  font-family: "Geist Sans";
+  src: url("../fonts/geist-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../fonts/geist-mono.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Pixel";
+  src: url("../fonts/geist-pixel.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}

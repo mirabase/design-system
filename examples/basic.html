@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirabase design system: basic example</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%23141414'/%3E%3Cpath fill='%23f4f4f1' d='M2 2h1v4H2zM5 2h1v4H5zM3 3h1v1H3zM4 3h1v1H4z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../tokens/tokens.css">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<style>
+  /* Page layout for this example only. Everything else comes from the four stylesheets above. */
+  .page { width: min(1080px, calc(100% - 2 * var(--mb-space-24))); margin: 0 auto; padding: var(--mb-space-48) 0; }
+  .page > section { padding: var(--mb-space-32) 0; border-top: 1px dashed var(--mb-color-line); }
+  .page h1 { font: 500 clamp(40px, 6vw, 72px)/1 var(--mb-type-body); letter-spacing: -.045em; margin: var(--mb-space-16) 0; }
+  .page h2 { font: 500 24px/1.2 var(--mb-type-body); letter-spacing: -.02em; margin: 0 0 var(--mb-space-24); }
+  .row { display: flex; flex-wrap: wrap; gap: var(--mb-space-12); align-items: center; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--mb-space-24); align-items: start; }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--mb-space-12); }
+  .swatches div { border: 1px solid var(--mb-color-line); }
+  .swatches i { display: block; height: 64px; border-bottom: 1px solid var(--mb-color-line); }
+  .swatches code { display: block; padding: var(--mb-space-8); font-size: 12px; }
+  .form label { display: block; font-size: 14px; margin-bottom: var(--mb-space-8); }
+  .form .btn { margin-top: var(--mb-space-16); }
+  .mode { margin-left: auto; }
+</style>
+</head>
+<body data-design-system data-ds-mode="mono">
+<main class="page">
+  <div class="row">
+    <div class="eyebrow">MIRABASE / BASIC EXAMPLE</div>
+    <label class="mode meta">Palette
+      <select id="mode" aria-label="Palette">
+        <option value="mono">Monochrome</option>
+        <option value="blue">Blue accent</option>
+        <option value="dark">Dark</option>
+        <option value="dark-blue">Dark, blue accent</option>
+      </select>
+    </label>
+  </div>
+  <h1>Type, colour, <span class="pixel">controls.</span></h1>
+  <p class="note">This page loads tokens/tokens.css, css/fonts.css, css/base.css and css/components.css. Nothing comes from the guide.</p>
+
+  <section>
+    <h2>Type</h2>
+    <p>Body text is Geist Sans at 16px with a 1.65 line height. <a href="https://mirabase.io/">Links</a> inherit the text colour.</p>
+    <p class="mono">Geist Mono carries code, labels and metadata: <code>--mb-type-code</code></p>
+    <p class="pixel" style="font-size:32px;margin:0">Geist Pixel marks one word of a headline.</p>
+    <p class="meta">Metadata line · 2026.12.07</p>
+  </section>
+
+  <section>
+    <h2>Colour</h2>
+    <div class="swatches">
+      <div><i style="background:var(--mb-color-canvas)"></i><code>--mb-color-canvas</code></div>
+      <div><i style="background:var(--mb-color-band)"></i><code>--mb-color-band</code></div>
+      <div><i style="background:var(--mb-color-control)"></i><code>--mb-color-control</code></div>
+      <div><i style="background:var(--mb-color-ink)"></i><code>--mb-color-ink</code></div>
+      <div><i style="background:var(--mb-color-muted)"></i><code>--mb-color-muted</code></div>
+      <div><i style="background:var(--mb-semantic-action-background)"></i><code>--mb-semantic-action-background</code></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Buttons</h2>
+    <div class="actions">
+      <button class="btn primary press-action large" type="button"><span class="press-label">Connect to the API</span></button>
+      <a class="btn large" href="https://mirabase.io/developers">Read the docs</a>
+    </div>
+    <div class="row" style="margin-top:var(--mb-space-24)">
+      <button class="btn primary press-action" type="button"><span class="press-label">Save profile</span></button>
+      <button class="btn" type="button">Cancel</button>
+      <button class="btn" type="button" disabled>Unavailable</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Form</h2>
+    <div class="two">
+      <form class="panel form" id="form" novalidate>
+        <label for="name">Profile name (required)</label>
+        <input id="name" placeholder="e.g. Reading workspace" aria-describedby="name-error">
+        <p class="error" id="name-error"></p>
+        <label for="plan">Plan</label>
+        <select id="plan"><option>Free</option><option>Team</option></select>
+        <div><button class="btn primary press-action" type="submit"><span class="press-label">Save profile</span></button></div>
+      </form>
+      <div>
+        <div class="feedback">Empty: no profiles yet.</div>
+        <p class="note">Validate on submit and associate the error with its input.</p>
+        <div class="callout"><b>Callout.</b> Use it for one fact the reader must not miss.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Status labels</h2>
+    <div class="row">
+      <span class="badge">Observed</span>
+      <span class="badge">Local extension</span>
+      <span class="feed-chip">Guide</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tabs and code</h2>
+    <div class="tabs" role="tablist" aria-label="Example language">
+      <button role="tab" aria-selected="true" id="tab-0" aria-controls="code">curl</button>
+      <button role="tab" aria-selected="false" tabindex="-1" id="tab-1" aria-controls="code">TypeScript</button>
+    </div>
+    <div class="codebox" id="code" role="tabpanel" aria-labelledby="tab-0">
+      <div class="codebar"><span>Terminal</span><button class="copy" type="button">Copy code</button></div>
+      <pre tabindex="0"><code>curl https://api.example.test/v2/context
+  # Fictional specimen: no request is sent</code></pre>
+    </div>
+  </section>
+
+  <section>
+    <h2>Table, cards and disclosure rows</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Token</th><th>Value</th></tr></thead>
+        <tbody>
+          <tr><td><code>--mb-control-height</code></td><td>48px</td></tr>
+          <tr><td><code>--mb-motion-control</code></td><td>140ms</td></tr>
+          <tr><td><code>--mb-radius-control</code></td><td>0px</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cards" style="margin-top:var(--mb-space-24)">
+      <article class="content-card"><h3 class="pixel">Security</h3><p>Scoped access, deliberate actions.</p></article>
+      <article class="content-card"><h3 class="pixel">Reliability</h3><p>Versioned content, traceable changes.</p></article>
+      <article class="content-card"><h3 class="pixel">Speed</h3><p>Keep the next action close.</p></article>
+    </div>
+    <div style="margin-top:var(--mb-space-24)">
+      <details class="feed-row"><summary><span class="feed-date">2026.11.24</span><strong>Context examples</strong><span class="feed-chip">Guide</span><span class="feed-plus" aria-hidden="true">+</span></summary><p>A specimen of a guide entry.</p></details>
+      <details class="feed-row"><summary><span class="feed-date">2026.11.18</span><strong>Release notes</strong><span class="feed-chip">Update</span><span class="feed-plus" aria-hidden="true">+</span></summary><p>A specimen of an update entry.</p></details>
+    </div>
+  </section>
+</main>
+<script>
+  // Example behaviour only: palette switch, tab state, submit validation.
+  const mode = document.getElementById("mode")
+  mode.addEventListener("change", () => { document.body.dataset.dsMode = mode.value })
+  const tabs = [...document.querySelectorAll('[role="tab"]')]
+  tabs.forEach((tab) => tab.addEventListener("click", () => {
+    tabs.forEach((t) => { t.setAttribute("aria-selected", String(t === tab)); t.tabIndex = t === tab ? 0 : -1 })
+    document.getElementById("code").setAttribute("aria-labelledby", tab.id)
+  }))
+  document.getElementById("form").addEventListener("submit", (event) => {
+    event.preventDefault()
+    const input = document.getElementById("name"), empty = !input.value.trim()
+    input.setAttribute("aria-invalid", String(empty))
+    document.getElementById("name-error").textContent = empty ? "Enter a profile name." : ""
+    if (empty) input.focus()
+  })
+</script>
+</body>
+</html>
