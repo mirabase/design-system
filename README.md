@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="brand/wordmark.svg" alt="Mirabase" width="240">
-</p>
+<p align="center"><img src="brand/banner-dark.webp" alt="Mirabase" width="600"></p>
 
 <h1 align="center">Mirabase Design System</h1>
 
@@ -117,7 +115,7 @@ index.html        the guide
 tokens/           design tokens: CSS, DTCG JSON, source JSON, resolved JSON
 css/              mirabase.css (all-in-one), fonts.css, base.css, components.css, dashboard.css
 fonts/            Geist Sans, Geist Mono, Geist Pixel (SIL OFL 1.1)
-brand/            wordmark and illustrations (not covered by the licence)
+brand/            banner, wordmark and illustrations (not covered by the licence)
 examples/         standalone pages built from tokens/ and css/ only
 guide/            the guide's own script and styles
 evidence/         measurements and screenshots from mirabase.io, coverage and checks
