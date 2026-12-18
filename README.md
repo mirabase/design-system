@@ -11,7 +11,6 @@
   <a href="https://github.com/mirabase/design-system/releases"><img src="https://img.shields.io/github/v/release/mirabase/design-system?label=release" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache-2.0"></a>
   <a href="https://mirabase.github.io/design-system/"><img src="https://img.shields.io/badge/docs-guide-141414.svg" alt="Guide"></a>
-  <a href="https://discord.gg/6ABG3vbdn5"><img src="https://img.shields.io/badge/chat-Discord-5865F2.svg" alt="Discord"></a>
 </p>
 
 <p align="center">
@@ -129,7 +128,6 @@ scripts/          token export and repository checks
 - Website: [mirabase.io](https://mirabase.io)
 - Developer docs: [mirabase.io/developers](https://mirabase.io/developers)
 - Console and API keys: [console.mirabase.io](https://console.mirabase.io)
-- Community: [Discord](https://discord.gg/6ABG3vbdn5)
 
 ## Contributing
 
